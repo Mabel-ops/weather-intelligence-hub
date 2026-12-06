@@ -1,16 +1,42 @@
-// 气象行业情报监测平台 - 数据文件
-// 最后更新: 2026-12-05 08:53:36
-// 数据来源: Web Crawler + Manual Collection
+// 气象行业情报监测平台 - 模拟数据
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 7,
-        "keyIntel": 35,
+        "weeklyIntel": 14,
+        "keyIntel": 34,
         "companies": 10,
         "trends": 8
     },
-    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。Weather & Radar等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
+    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。The Weather Channel等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
     "tocIntelligence": [
+        {
+            "id": 1796545140333,
+            "title": "The Weather Channel优化用户体验",
+            "company": "The Weather Channel",
+            "field": "ToC",
+            "date": "2026-12-06",
+            "type": "产品",
+            "rating": "A",
+            "summary": "The Weather Channel宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://theweatherchannel.com/news",
+            "aiAnalysis": "The Weather Channel此举将进一步强化其市场竞争力",
+            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
+            "ratingReason": "重要功能更新，具有较强参考价值"
+        },
+        {
+            "id": 1796545140335,
+            "title": "Windy.com上线智能分析系统",
+            "company": "Windy.com",
+            "field": "ToC",
+            "date": "2026-12-06",
+            "type": "AI",
+            "rating": "B",
+            "summary": "Windy.com宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://windy.com.com/news",
+            "aiAnalysis": "Windy.com此举反映了行业向智能化方向发展的趋势",
+            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
+            "ratingReason": "常规功能更新，行业普遍趋势"
+        },
         {
             "id": 1796459595888,
             "title": "Weather & Radar改进数据源",
@@ -446,20 +472,6 @@ const MOCK_DATA = {
             "ratingReason": "重要功能更新，具有较强参考价值"
         },
         {
-            "id": 1795075417542,
-            "title": "The Weather Channel优化用户体验",
-            "company": "The Weather Channel",
-            "field": "ToC",
-            "date": "2026-11-19",
-            "type": "产品",
-            "rating": "S",
-            "summary": "The Weather Channel宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://theweatherchannel.com/news",
-            "aiAnalysis": "The Weather Channel此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
-            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
-        },
-        {
             "id": 1794988799135,
             "title": "The Weather Channel发布财报",
             "company": "The Weather Channel",
@@ -696,20 +708,6 @@ const MOCK_DATA = {
             "aiAnalysis": "Weather & Radar此举体现了在技术创新方面的持续投入",
             "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
             "ratingReason": "重要功能更新，具有较强参考价值"
-        },
-        {
-            "id": 1793863701174,
-            "title": "Weathernews拓展新市场",
-            "company": "Weathernews",
-            "field": "ToC",
-            "date": "2026-11-05",
-            "type": "商业",
-            "rating": "S",
-            "summary": "Weathernews宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://weathernews.com/news",
-            "aiAnalysis": "Weathernews此举体现了在技术创新方面的持续投入",
-            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
-            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
         }
     ],
     "tocAppUpdates": [
