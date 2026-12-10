@@ -1,8 +1,10 @@
-// 气象行业情报监测平台 - 模拟数据
+// 气象行业情报监测平台 - 数据文件
+// 最后更新: 2026-12-10 15:10:44
+// 数据来源: Web Crawler + Manual Collection
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 16,
+        "weeklyIntel": 7,
         "keyIntel": 34,
         "companies": 10,
         "trends": 8
@@ -723,6 +725,75 @@ const MOCK_DATA = {
             "source": "App Store",
             "review_analysis": {
                 "total": 50,
+                "average_rating": 2.54,
+                "rating_distribution": {
+                    "5星": 7,
+                    "4星": 8,
+                    "3星": 10,
+                    "2星": 5,
+                    "1星": 20
+                },
+                "sentiment": "负面"
+            }
+        },
+        {
+            "id": 22,
+            "company": "The Weather Channel",
+            "version": "16.33.0",
+            "date": "2026-12-01",
+            "rating": "S",
+            "updateContent": "Gardening just got a major glow-up! Meet the all-new Gardening experience with plant search, filters, and a bigger plant library. We’ve also improved Apple Watch alerts and push notifications, plus squashed bugs throughout.\n\nQuestions? Contact us at iphonesupport@weather.com",
+            "highlights": "版本 16.33.0 更新，用户评分 4.8/5.0",
+            "insightForMoji": "The Weather Channel的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
+                "total": 50,
+                "average_rating": 3.82,
+                "rating_distribution": {
+                    "5星": 30,
+                    "4星": 3,
+                    "3星": 5,
+                    "2星": 2,
+                    "1星": 10
+                },
+                "sentiment": "中性"
+            }
+        },
+        {
+            "id": 21,
+            "company": "彩云天气",
+            "version": "7.64.0",
+            "date": "2026-11-24",
+            "rating": "B",
+            "updateContent": "1. 全面适配 iPhone Duo：地图页天气与地图左右同屏展示，大屏浏览更高效\n2. 修复了一些已知问题",
+            "highlights": "版本 7.64.0 更新，用户评分 3.8/5.0",
+            "insightForMoji": "彩云天气的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
+                "total": 50,
+                "average_rating": 2.94,
+                "rating_distribution": {
+                    "5星": 21,
+                    "4星": 2,
+                    "3星": 3,
+                    "2星": 1,
+                    "1星": 23
+                },
+                "sentiment": "负面"
+            }
+        },
+        {
+            "id": 23,
+            "company": "Weather Underground",
+            "version": "6.21",
+            "date": "2025-06-30",
+            "rating": "B",
+            "updateContent": "Thanks for using Weather Underground! Please email us at support@wunderground.com with any suggestions or questions.",
+            "highlights": "版本 6.21 更新，用户评分 3.9/5.0",
+            "insightForMoji": "Weather Underground的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
+                "total": 50,
                 "average_rating": 2.62,
                 "rating_distribution": {
                     "5星": 7,
@@ -1050,75 +1121,6 @@ const MOCK_DATA = {
                     "3星": 2,
                     "2星": 3,
                     "1星": 13
-                },
-                "sentiment": "中性"
-            }
-        },
-        {
-            "id": 21,
-            "company": "彩云天气",
-            "version": "7.64.0",
-            "date": "2026-11-24",
-            "rating": "B",
-            "updateContent": "1. 全面适配 iPhone Duo：地图页天气与地图左右同屏展示，大屏浏览更高效\n2. 修复了一些已知问题",
-            "highlights": "版本 7.64.0 更新，用户评分 3.8/5.0",
-            "insightForMoji": "彩云天气的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 50,
-                "average_rating": 2.84,
-                "rating_distribution": {
-                    "5星": 20,
-                    "4星": 1,
-                    "3星": 4,
-                    "2星": 1,
-                    "1星": 24
-                },
-                "sentiment": "负面"
-            }
-        },
-        {
-            "id": 23,
-            "company": "Weather Underground",
-            "version": "6.21",
-            "date": "2025-06-30",
-            "rating": "B",
-            "updateContent": "Thanks for using Weather Underground! Please email us at support@wunderground.com with any suggestions or questions.",
-            "highlights": "版本 6.21 更新，用户评分 3.9/5.0",
-            "insightForMoji": "Weather Underground的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 50,
-                "average_rating": 2.8,
-                "rating_distribution": {
-                    "5星": 10,
-                    "4星": 7,
-                    "3星": 12,
-                    "2星": 5,
-                    "1星": 16
-                },
-                "sentiment": "负面"
-            }
-        },
-        {
-            "id": 22,
-            "company": "The Weather Channel",
-            "version": "16.33.0",
-            "date": "2026-12-01",
-            "rating": "S",
-            "updateContent": "Gardening just got a major glow-up! Meet the all-new Gardening experience with plant search, filters, and a bigger plant library. We’ve also improved Apple Watch alerts and push notifications, plus squashed bugs throughout.\n\nQuestions? Contact us at iphonesupport@weather.com",
-            "highlights": "版本 16.33.0 更新，用户评分 4.8/5.0",
-            "insightForMoji": "The Weather Channel的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 50,
-                "average_rating": 3.42,
-                "rating_distribution": {
-                    "5星": 28,
-                    "4星": 1,
-                    "3星": 1,
-                    "2星": 4,
-                    "1星": 16
                 },
                 "sentiment": "中性"
             }
