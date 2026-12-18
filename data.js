@@ -1,16 +1,28 @@
-// 气象行业情报监测平台 - 数据文件
-// 最后更新: 2026-12-17 06:58:57
-// 数据来源: Web Crawler + Manual Collection
+// 气象行业情报监测平台 - 模拟数据
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 7,
+        "weeklyIntel": 16,
         "keyIntel": 32,
         "companies": 10,
         "trends": 8
     },
-    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。AccuWeather等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
+    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。Windy.com等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
     "tocIntelligence": [
+        {
+            "id": 1797573543433,
+            "title": "Windy.com拓展新市场",
+            "company": "Windy.com",
+            "field": "ToC",
+            "date": "2026-12-18",
+            "type": "商业",
+            "rating": "S",
+            "summary": "Windy.com宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://windy.com.com/news",
+            "aiAnalysis": "Windy.com此举反映了行业向智能化方向发展的趋势",
+            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
+            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
+        },
         {
             "id": 1797489824027,
             "title": "AccuWeather改进数据源",
@@ -696,20 +708,6 @@ const MOCK_DATA = {
             "aiAnalysis": "The Weather Channel此举反映了行业向智能化方向发展的趋势",
             "impactOnMoji": "对墨迹天气的影响：值得评估对自身产品策略的启示",
             "ratingReason": "常规功能更新，行业普遍趋势"
-        },
-        {
-            "id": 1795332857523,
-            "title": "Weather & Radar强化AI预测能力",
-            "company": "Weather & Radar",
-            "field": "ToC",
-            "date": "2026-11-22",
-            "type": "AI",
-            "rating": "S",
-            "summary": "Weather & Radar宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://weather&radar.com/news",
-            "aiAnalysis": "Weather & Radar此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：值得评估对自身产品策略的启示",
-            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
         }
     ],
     "tocAppUpdates": [
