@@ -1,8 +1,10 @@
-// 气象行业情报监测平台 - 模拟数据
+// 气象行业情报监测平台 - 数据文件
+// 最后更新: 2026-12-18 06:22:21
+// 数据来源: Web Crawler + Manual Collection
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 16,
+        "weeklyIntel": 7,
         "keyIntel": 32,
         "companies": 10,
         "trends": 8
@@ -824,6 +826,57 @@ const MOCK_DATA = {
             "insightForMoji": "Weather Underground的更新值得关注，建议分析其功能变化和用户反馈。",
             "source": "App Store",
             "review_analysis": {
+                "total": 0,
+                "average_rating": 0,
+                "rating_distribution": {},
+                "sentiment": "无数据"
+            }
+        },
+        {
+            "id": 22,
+            "company": "The Weather Channel",
+            "version": "16.35",
+            "date": "2026-12-14",
+            "rating": "S",
+            "updateContent": "We're always working to make The Weather Channel app better for everyone. This update improves VoiceOver support across the app, including ads, the current temperature, and weather cards. Plus a few behind-the-scenes fixes to keep things running smoothly. Clear skies ahead.\n\nQuestions? Contact us at iphonesupport@weather.com",
+            "highlights": "版本 16.35 更新，用户评分 4.8/5.0",
+            "insightForMoji": "The Weather Channel的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
+                "total": 0,
+                "average_rating": 0,
+                "rating_distribution": {},
+                "sentiment": "无数据"
+            }
+        },
+        {
+            "id": 21,
+            "company": "彩云天气",
+            "version": "7.65.0",
+            "date": "2026-12-15",
+            "rating": "B",
+            "updateContent": "1. iPhone Duo 体验升级：新增地图全屏和天气数据全屏查看模式\n2. 支持切换地址显示方式\n3. 修复了一些已知问题",
+            "highlights": "版本 7.65.0 更新，用户评分 3.8/5.0",
+            "insightForMoji": "彩云天气的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
+                "total": 0,
+                "average_rating": 0,
+                "rating_distribution": {},
+                "sentiment": "无数据"
+            }
+        },
+        {
+            "id": 23,
+            "company": "Weather Underground",
+            "version": "6.21",
+            "date": "2025-06-30",
+            "rating": "B",
+            "updateContent": "Thanks for using Weather Underground! Please email us at support@wunderground.com with any suggestions or questions.",
+            "highlights": "版本 6.21 更新，用户评分 3.9/5.0",
+            "insightForMoji": "Weather Underground的更新值得关注，建议分析其功能变化和用户反馈。",
+            "source": "App Store",
+            "review_analysis": {
                 "total": 50,
                 "average_rating": 2.5,
                 "rating_distribution": {
@@ -1064,63 +1117,6 @@ const MOCK_DATA = {
                     "1星": 4
                 },
                 "sentiment": "正面"
-            }
-        },
-        {
-            "id": 21,
-            "company": "彩云天气",
-            "version": "7.64.0",
-            "date": "2026-11-24",
-            "rating": "B",
-            "updateContent": "1. 全面适配 iPhone Duo：地图页天气与地图左右同屏展示，大屏浏览更高效\n2. 修复了一些已知问题",
-            "highlights": "版本 7.64.0 更新，用户评分 3.8/5.0",
-            "insightForMoji": "彩云天气的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 50,
-                "average_rating": 2.98,
-                "rating_distribution": {
-                    "5星": 22,
-                    "4星": 2,
-                    "3星": 2,
-                    "2星": 1,
-                    "1星": 23
-                },
-                "sentiment": "负面"
-            }
-        },
-        {
-            "id": 23,
-            "company": "Weather Underground",
-            "version": "6.21",
-            "date": "2025-06-30",
-            "rating": "B",
-            "updateContent": "Thanks for using Weather Underground! Please email us at support@wunderground.com with any suggestions or questions.",
-            "highlights": "版本 6.21 更新，用户评分 3.9/5.0",
-            "insightForMoji": "Weather Underground的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 0,
-                "average_rating": 0,
-                "rating_distribution": {},
-                "sentiment": "无数据"
-            }
-        },
-        {
-            "id": 22,
-            "company": "The Weather Channel",
-            "version": "16.33.0",
-            "date": "2026-12-01",
-            "rating": "S",
-            "updateContent": "Gardening just got a major glow-up! Meet the all-new Gardening experience with plant search, filters, and a bigger plant library. We’ve also improved Apple Watch alerts and push notifications, plus squashed bugs throughout.\n\nQuestions? Contact us at iphonesupport@weather.com",
-            "highlights": "版本 16.33.0 更新，用户评分 4.8/5.0",
-            "insightForMoji": "The Weather Channel的更新值得关注，建议分析其功能变化和用户反馈。",
-            "source": "App Store",
-            "review_analysis": {
-                "total": 0,
-                "average_rating": 0,
-                "rating_distribution": {},
-                "sentiment": "无数据"
             }
         }
     ],
