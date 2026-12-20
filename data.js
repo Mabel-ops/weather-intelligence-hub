@@ -1,16 +1,56 @@
-// 气象行业情报监测平台 - 数据文件
-// 最后更新: 2026-12-19 06:00:16
-// 数据来源: Web Crawler + Manual Collection
+// 气象行业情报监测平台 - 模拟数据
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 7,
+        "weeklyIntel": 16,
         "keyIntel": 33,
         "companies": 10,
         "trends": 8
     },
-    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。The Weather Channel等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
+    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。Weathernews等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
     "tocIntelligence": [
+        {
+            "id": 1797745510428,
+            "title": "Weathernews发布新版本",
+            "company": "Weathernews",
+            "field": "ToC",
+            "date": "2026-12-20",
+            "type": "产品",
+            "rating": "S",
+            "summary": "Weathernews宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://weathernews.com/news",
+            "aiAnalysis": "Weathernews此举将进一步强化其市场竞争力",
+            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
+            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
+        },
+        {
+            "id": 1797745510430,
+            "title": "Weather & Radar强化AI预测能力",
+            "company": "Weather & Radar",
+            "field": "ToC",
+            "date": "2026-12-20",
+            "type": "AI",
+            "rating": "B",
+            "summary": "Weather & Radar宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://weather&radar.com/news",
+            "aiAnalysis": "Weather & Radar此举反映了行业向智能化方向发展的趋势",
+            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
+            "ratingReason": "常规功能更新，行业普遍趋势"
+        },
+        {
+            "id": 1797745510431,
+            "title": "AccuWeather强化AI预测能力",
+            "company": "AccuWeather",
+            "field": "ToC",
+            "date": "2026-12-20",
+            "type": "AI",
+            "rating": "A",
+            "summary": "AccuWeather宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://accuweather.com/news",
+            "aiAnalysis": "AccuWeather此举体现了在技术创新方面的持续投入",
+            "impactOnMoji": "对墨迹天气的影响：建议密切关注用户反馈和市场反应",
+            "ratingReason": "重要功能更新，具有较强参考价值"
+        },
         {
             "id": 1797659287010,
             "title": "The Weather Channel获得新融资",
@@ -38,20 +78,6 @@ const MOCK_DATA = {
             "aiAnalysis": "Weathernews此举反映了行业向智能化方向发展的趋势",
             "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
             "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
-        },
-        {
-            "id": 1797659287012,
-            "title": "Weather & Radar强化AI预测能力",
-            "company": "Weather & Radar",
-            "field": "ToC",
-            "date": "2026-12-19",
-            "type": "AI",
-            "rating": "A",
-            "summary": "Weather & Radar宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://weather&radar.com/news",
-            "aiAnalysis": "Weather & Radar此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
-            "ratingReason": "重要功能更新，具有较强参考价值"
         },
         {
             "id": 1797573543433,
@@ -220,20 +246,6 @@ const MOCK_DATA = {
             "aiAnalysis": "彩云天气此举体现了在技术创新方面的持续投入",
             "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
             "ratingReason": "常规功能更新，行业普遍趋势"
-        },
-        {
-            "id": 1797170221731,
-            "title": "AccuWeather强化AI预测能力",
-            "company": "AccuWeather",
-            "field": "ToC",
-            "date": "2026-12-13",
-            "type": "AI",
-            "rating": "S",
-            "summary": "AccuWeather宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://accuweather.com/news",
-            "aiAnalysis": "AccuWeather此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
-            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
         },
         {
             "id": 1797170221732,
@@ -696,20 +708,6 @@ const MOCK_DATA = {
             "aiAnalysis": "Weather & Radar此举反映了行业向智能化方向发展的趋势",
             "impactOnMoji": "对墨迹天气的影响：值得评估对自身产品策略的启示",
             "ratingReason": "重要功能更新，具有较强参考价值"
-        },
-        {
-            "id": 1795516203131,
-            "title": "AccuWeather发布新版本",
-            "company": "AccuWeather",
-            "field": "ToC",
-            "date": "2026-11-24",
-            "type": "产品",
-            "rating": "B",
-            "summary": "AccuWeather宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://accuweather.com/news",
-            "aiAnalysis": "AccuWeather此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：值得评估对自身产品策略的启示",
-            "ratingReason": "常规功能更新，行业普遍趋势"
         }
     ],
     "tocAppUpdates": [
