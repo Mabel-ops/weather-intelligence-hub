@@ -1,16 +1,56 @@
-// 气象行业情报监测平台 - 数据文件
-// 最后更新: 2026-12-27 06:56:43
-// 数据来源: Web Crawler + Manual Collection
+// 气象行业情报监测平台 - 模拟数据
 
 const MOCK_DATA = {
     "stats": {
-        "weeklyIntel": 7,
+        "weeklyIntel": 16,
         "keyIntel": 36,
         "companies": 10,
         "trends": 8
     },
-    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在产品功能方面持续投入。Weathernews等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
+    "aiWeeklySummary": "本周气象行业ToC领域，主要竞品在AI技术方面持续投入。Weather & Radar等厂商发布了多项更新，行业整体呈现智能化、精细化发展趋势。",
     "tocIntelligence": [
+        {
+            "id": 1798443145404,
+            "title": "Weather & Radar推出AI驱动的新功能",
+            "company": "Weather & Radar",
+            "field": "ToC",
+            "date": "2026-12-28",
+            "type": "AI",
+            "rating": "A",
+            "summary": "Weather & Radar宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://weather&radar.com/news",
+            "aiAnalysis": "Weather & Radar此举体现了在技术创新方面的持续投入",
+            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
+            "ratingReason": "重要功能更新，具有较强参考价值"
+        },
+        {
+            "id": 1798443145406,
+            "title": "彩云天气获得新融资",
+            "company": "彩云天气",
+            "field": "ToC",
+            "date": "2026-12-28",
+            "type": "商业",
+            "rating": "A",
+            "summary": "彩云天气宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://彩云天气.com/news",
+            "aiAnalysis": "彩云天气此举反映了行业向智能化方向发展的趋势",
+            "impactOnMoji": "对墨迹天气的影响：值得评估对自身产品策略的启示",
+            "ratingReason": "重要功能更新，具有较强参考价值"
+        },
+        {
+            "id": 1798443145407,
+            "title": "Windy.com推出AI驱动的新功能",
+            "company": "Windy.com",
+            "field": "ToC",
+            "date": "2026-12-28",
+            "type": "AI",
+            "rating": "A",
+            "summary": "Windy.com宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
+            "source": "https://windy.com.com/news",
+            "aiAnalysis": "Windy.com此举有助于提升用户粘性和市场份额",
+            "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
+            "ratingReason": "重要功能更新，具有较强参考价值"
+        },
         {
             "id": 1798353697106,
             "title": "Weathernews拓展新市场",
@@ -80,20 +120,6 @@ const MOCK_DATA = {
             "aiAnalysis": "Windy.com此举将进一步强化其市场竞争力",
             "impactOnMoji": "对墨迹天气的影响：可以作为产品规划的参考，考虑类似功能",
             "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
-        },
-        {
-            "id": 1798182541244,
-            "title": "彩云天气获得新融资",
-            "company": "彩云天气",
-            "field": "ToC",
-            "date": "2026-12-25",
-            "type": "商业",
-            "rating": "A",
-            "summary": "彩云天气宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://彩云天气.com/news",
-            "aiAnalysis": "彩云天气此举反映了行业向智能化方向发展的趋势",
-            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
-            "ratingReason": "重要功能更新，具有较强参考价值"
         },
         {
             "id": 1798182541245,
@@ -680,34 +706,6 @@ const MOCK_DATA = {
             "summary": "Windy.com宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
             "source": "https://windy.com.com/news",
             "aiAnalysis": "Windy.com此举将进一步强化其市场竞争力",
-            "impactOnMoji": "对墨迹天气的影响：建议密切关注用户反馈和市场反应",
-            "ratingReason": "重要功能更新，具有较强参考价值"
-        },
-        {
-            "id": 1796029795907,
-            "title": "彩云天气提升准确率",
-            "company": "彩云天气",
-            "field": "ToC",
-            "date": "2026-11-30",
-            "type": "技术",
-            "rating": "S",
-            "summary": "彩云天气宣布发布最新产品更新，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://彩云天气.com/news",
-            "aiAnalysis": "彩云天气此举有助于提升用户粘性和市场份额",
-            "impactOnMoji": "对墨迹天气的影响：需要关注竞品的技术进展，评估是否跟进",
-            "ratingReason": "重大产品功能发布，涉及核心竞争力，对行业竞争格局有明显影响"
-        },
-        {
-            "id": 1796029795909,
-            "title": "Weathernews推出AI驱动的新功能",
-            "company": "Weathernews",
-            "field": "ToC",
-            "date": "2026-11-30",
-            "type": "AI",
-            "rating": "A",
-            "summary": "Weathernews宣布推出基于AI的新功能，旨在提升用户体验和预测准确率。该功能已在主要市场上线，预期将对行业产生积极影响。",
-            "source": "https://weathernews.com/news",
-            "aiAnalysis": "Weathernews此举体现了在技术创新方面的持续投入",
             "impactOnMoji": "对墨迹天气的影响：建议密切关注用户反馈和市场反应",
             "ratingReason": "重要功能更新，具有较强参考价值"
         }
